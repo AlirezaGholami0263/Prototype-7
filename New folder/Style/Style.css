@@ -1,0 +1,121 @@
+body{
+    background-color: #f2f2f2;
+    font-family: sans-serif;
+}
+h1{
+    text-align: center;
+}
+main {
+    display: flex;
+}
+
+section.sec1 {
+    display: block;
+}
+
+span {
+    display: block;
+    padding: 10px 550px 10px 10px;
+    color: #f9eae8;
+    margin-bottom: 15px;
+    margin-top: 15px;
+    margin-right: 50px;
+    margin-left: 50px;
+}
+
+span.facebook {
+    border: 1px solid #5670a5;
+    border-radius: 5px;
+    background-color: #5670a5;
+}
+
+span.twitter {
+    border: 1px solid #6cb6ef;
+    border-radius: 5px;
+    background-color: #6cb6ef;
+}
+
+span.google {
+    border: 1px solid #e06454;
+    border-radius: 5px;
+    background-color: #e06454;
+}
+
+section.sec2 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 200px;
+    justify-content: center;
+    position: relative;
+}
+
+.line {
+    width: 2px;
+    background-color: #999;
+    flex-grow: 1;
+}
+
+.circle {
+    width: 40px;
+    height: 40px;
+    background-color: white;
+    border: 2px solid #999;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    font-family: sans-serif;
+    font-size: 14px;
+    color: #555;
+}
+form{
+    margin-top: 15px;
+}
+input[type="text"]{
+    display: block;
+    margin-left: 50px;
+    padding: 5px 480px 5px 5px;
+    margin-bottom: 30px;
+    border: 1px solid  #fdfdfd;
+}
+input[type="password"]{
+    display: block;
+    margin-left: 50px;
+    padding: 5px 480px 5px 5px;
+    border: 1px solid white;
+}
+section>a{
+    display: block;
+    border: 1px solid #27b581;
+    border-radius: 5px ;
+    padding: 8px 0;
+    margin-top: 30px;
+    margin-left: 50px;
+    text-decoration: none;
+    color: #d4efe5;
+    background-color: #27b581;
+    text-align: center;
+}
+footer{
+    display: flex;
+    flex: 1;
+    justify-content: center;
+    margin: 0 10px;
+}
+footer>a{
+    margin: 15px auto;
+    border: 1px solid #666;
+    width: 100%;
+    padding: 15px 0;
+    text-align: center;
+    background-color: #666;
+    text-decoration: none;
+    color: #d7d7d7;
+}
+footer>a:hover{
+    border: 1px solid black;
+}
